@@ -1,0 +1,12 @@
+Database
+Q1: What is a database?
+
+Answer: An organized collection of structured data stored electronically.
+
+Q2: Name two database management systems (DBMS).
+
+Answer: MySQL, Oracle.
+
+Q3: Why are databases important?
+
+Answer: They allow efficient storage, retrieval, and management of data.

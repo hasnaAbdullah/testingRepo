@@ -1,0 +1,12 @@
+Large Language Model (LLM)
+Q1: What does LLM stand for?
+
+Answer: Large Language Model.
+
+Q2: Give two examples of LLMs.
+
+Answer: ChatGPT, Google Gemini.
+
+Q3: What is the main capability of LLMs?
+
+Answer: Understanding and generating human-like text.

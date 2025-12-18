@@ -1,0 +1,12 @@
+Programming Language
+Q1: What is a programming language?
+
+Answer: A formal language used to write instructions that computers can execute.
+
+Q2: Give two examples of high-level programming languages.
+
+Answer: Python, Java.
+
+Q3: What is the difference between high-level and low-level languages?
+
+Answer: High-level languages are closer to human language and easier to use, while low-level languages are closer to machine code and harder to read.

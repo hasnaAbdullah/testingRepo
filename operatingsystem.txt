@@ -1,0 +1,12 @@
+ 2. Operating System
+Q1: What is the main role of an operating system?
+
+Answer: To manage hardware and software resources and provide services for applications.
+
+Q2: Name two popular operating systems.
+
+Answer: Windows, Linux.
+
+Q3: Why is the operating system considered a bridge between user and hardware?
+
+Answer: Because it translates user commands into instructions the hardware can understand.

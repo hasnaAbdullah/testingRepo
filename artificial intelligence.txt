@@ -1,0 +1,12 @@
+Artificial Intelligence (AI)
+Q1: What is artificial intelligence?
+
+Answer: The ability of machines to perform tasks that normally require human intelligence.
+
+Q2: Give two examples of AI applications.
+
+Answer: Self-driving cars, chatbots.
+
+Q3: What is the difference between AI and machine learning?
+
+Answer: AI is the broader concept of intelligent machines, while machine learning is a subset that focuses on learning from data

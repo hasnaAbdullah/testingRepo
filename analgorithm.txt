@@ -1,0 +1,12 @@
+Algorithm
+Q1: What is an algorithm?
+
+Answer: A step-by-step procedure to solve a problem or perform a task.
+
+Q2: Give one example of an algorithm in daily life.
+
+Answer: A recipe for cooking is an algorithm.
+
+Q3: Why are algorithms important in computing?
+
+Answer: They provide clear instructions for solving problems efficiently

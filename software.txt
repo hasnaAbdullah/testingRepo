@@ -1,0 +1,13 @@
+Software Questions & Answers
+
+Q1: What is the main difference between software and hardware?
+
+Answer: Software is a set of instructions or programs that tell the computer what to do, while hardware refers to the physical components of the computer (like CPU, keyboard, monitor).
+
+Q2: Give two examples of application software.
+
+Answer: Microsoft Word (word processing) and Google Chrome (web browser).
+
+Q3: What type of software manages the computer’s resources and provides a platform for applications?
+
+Answer: System software, specifically the Operating System (e.g., Windows, Linux, macOS).
